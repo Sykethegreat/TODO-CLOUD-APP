@@ -1,0 +1,10 @@
+todo-cloud-app/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── models.py
+│   └── database.py
+│
+├── requirements.txt
+└── .gitignore
